@@ -2,10 +2,10 @@ name: Recordatorio de Comidas
 
 on:
   schedule:
-    - cron: '45 12 * * *'
-    - cron: '30 13 * * *'
-    - cron: '0 19 * * *'
-    - cron: '0 23 * * *'
+    - cron: '30 10 * * *'  # 07:30 ARG (Desayuno)
+    - cron: '0 13 * * *'   # 10:00 ARG (Almuerzo)
+    - cron: '0 19 * * *'   # 16:00 ARG (Merienda)
+    - cron: '0 22 * * *'   # 19:00 ARG (Cena)
   workflow_dispatch:
 
 jobs:
