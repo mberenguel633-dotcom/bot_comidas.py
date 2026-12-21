@@ -85,25 +85,23 @@ def revisar_comida():
     zona_horaria = ZoneInfo("America/Argentina/Buenos_Aires")
     ahora = datetime.datetime.now(zona_horaria)
     dia_actual = DIAS_SEMANA[ahora.weekday()]
-
     comidas_hoy = plan_comidas.get(dia_actual, {})
+    
+    # Detecta si apretaste el botón "Run workflow" manualmente en GitHub
+    es_manual = os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch"
 
     for comida, info in comidas_hoy.items():
-        # Convierte la hora de la comida en un objeto de tiempo de hoy
         hora_obj = datetime.datetime.strptime(info["hora"], "%H:%M").time()
         hora_comida = datetime.datetime.combine(ahora.date(), hora_obj, tzinfo=zona_horaria)
-
-        # Calcula cuántos minutos pasaron desde la hora programada
         diferencia_minutos = (ahora - hora_comida).total_seconds() / 60
 
-        # Envía el aviso si estamos dentro de los 10 minutos posteriores a la hora
-        if -5 <= diferencia_minutos < 45:
+        # Envía si está en horario O si lo ejecutaste manualmente para probar
+        if (-5 <= diferencia_minutos < 45) or es_manual:
             mensaje = (
                 f"⏰ *¡HORA DE COMER!* ({info['hora']})\n"
                 f"📅 *Día:* {dia_actual.capitalize()}\n"
                 f"🍽️ *{comida.capitalize()}:* {info['plato']}"
             )
             enviar_telegram(mensaje)
-
 if __name__ == "__main__":
     revisar_comida()
