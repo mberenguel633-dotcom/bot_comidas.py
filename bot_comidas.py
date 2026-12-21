@@ -97,7 +97,7 @@ def revisar_comida():
         diferencia_minutos = (ahora - hora_comida).total_seconds() / 60
 
         # Envía el aviso si estamos dentro de los 10 minutos posteriores a la hora
-        if 0 <= diferencia_minutos < 10:
+        if -5 <= diferencia_minutos < 45:
             mensaje = (
                 f"⏰ *¡HORA DE COMER!* ({info['hora']})\n"
                 f"📅 *Día:* {dia_actual.capitalize()}\n"
