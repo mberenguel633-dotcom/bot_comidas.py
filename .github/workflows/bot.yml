@@ -2,31 +2,23 @@ name: Recordatorio de Comidas
 
 on:
   schedule:
-    # Horarios en UTC (Argentina + 3 horas):
-    # 11:00 UTC = 08:00 ARG
-    # 13:30 UTC = 10:30 ARG
-    # 19:00 UTC = 16:00 ARG
-    # 23:00 UTC = 20:00 ARG
     - cron: '0 11 * * *'
     - cron: '30 13 * * *'
     - cron: '0 19 * * *'
     - cron: '0 23 * * *'
-  workflow_dispatch: # Permite ejecutarlo manualmente para probar
+  workflow_dispatch:
 
 jobs:
   ejecutar-bot:
     runs-on: ubuntu-latest
     steps:
-      - name: Descargar código
+      - name: Descargar codigo
         uses: actions/checkout@v4
-
       - name: Configurar Python
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-
-      - name: Instalar librería requests
+      - name: Instalar libreria requests
         run: pip install requests
-
       - name: Correr script
         run: python bot_comidas.py
