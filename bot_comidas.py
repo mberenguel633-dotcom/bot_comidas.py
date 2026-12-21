@@ -8,7 +8,7 @@ CHAT_ID = "8975719942"
 
 plan_comidas = {
     "lunes": {
-        "desayuno": {"plato": "Tostadas de pan integral con palta y 2 huevos revueltos e infusión.", "hora": "08:32"},
+        "desayuno": {"plato": "Tostadas de pan integral con palta y 2 huevos revueltos e infusión.", "hora": "09:32"},
         "almuerzo": {"plato": "Filet de merluza o caballa al horno con ensalada de hojas verdes, tomate y arroz integral.", "hora": "10:30"},
         "merienda": {"plato": "Yogur natural con un puñado de nueces y arándanos.", "hora": "16:00"},
         "cena": {"plato": "Pechuga de pollo a la plancha con calabaza y brócoli al vapor.", "hora": "20:00"}
