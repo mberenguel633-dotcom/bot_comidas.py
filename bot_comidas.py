@@ -8,46 +8,46 @@ CHAT_ID = "8975719942"
 
 plan_comidas = {
     "lunes": {
-        "desayuno": {"plato": "Tostadas de pan integral con palta y 2 huevos revueltos e infusión.", "hora": "09:45"},
-        "almuerzo": {"plato": "Filet de merluza o caballa al horno con ensalada de hojas verdes, tomate y arroz integral.", "hora": "10:30"},
+        "desayuno": {"plato": "Tostadas de pan integral con palta y 2 huevos revueltos e infusión.", "hora": "07:30"},
+        "almuerzo": {"plato": "Filet de merluza o caballa al horno con ensalada de hojas verdes, tomate y arroz integral.", "hora": "10:00"},
         "merienda": {"plato": "Yogur natural con un puñado de nueces y arándanos.", "hora": "16:00"},
-        "cena": {"plato": "Pechuga de pollo a la plancha con calabaza y brócoli al vapor.", "hora": "20:00"}
+        "cena": {"plato": "Pechuga de pollo a la plancha con calabaza y brócoli al vapor.", "hora": "19:00"}
     },
     "martes": {
-        "desayuno": {"plato": "Avena cocida (en agua o leche) con semillas de chía, canela y banana en rodajas.", "hora": "08:00"},
-        "almuerzo": {"plato": "Ensalada completa de lentejas, zanahoria rallada, morrón, huevo duro y aceite de oliva.", "hora": "10:30"},
+        "desayuno": {"plato": "Avena cocida (en agua o leche) con semillas de chía, canela y banana en rodajas.", "hora": "07:30"},
+        "almuerzo": {"plato": "Ensalada completa de lentejas, zanahoria rallada, morrón, huevo duro y aceite de oliva.", "hora": "10:00"},
         "merienda": {"plato": "Tostada integral con queso untable descremado + rooibos o manzanilla.", "hora": "16:00"},
-        "cena": {"plato": "Omelette de espinaca y champiñones con ensalada de rúcula y tomates cherry.", "hora": "20:00"}
+        "cena": {"plato": "Omelette de espinaca y champiñones con ensalada de rúcula y tomates cherry.", "hora": "19:00"}
     },
     "miercoles": {
-        "desayuno": {"plato": "Pan integral con pasta de maní natural (sin azúcar) y rodajas de manzana.", "hora": "08:00"},
-        "almuerzo": {"plato": "Salmón, trucha o atún al natural con quinoa y vegetales salteados (zucchini, cebolla).", "hora": "10:30"},
+        "desayuno": {"plato": "Pan integral con pasta de maní natural (sin azúcar) y rodajas de manzana.", "hora": "07:30"},
+        "almuerzo": {"plato": "Salmón, trucha o atún al natural con quinoa y vegetales salteados (zucchini, cebolla).", "hora": "10:00"},
         "merienda": {"plato": "Un puñado de almendras y 1 fruta fresca (mandarina, pera o kiwi).", "hora": "16:00"},
-        "cena": {"plato": "Un puñado de almendras y 1 fruta fresca (mandarina, pera o kiwi).", "hora": "20:00"}
+        "cena": {"plato": "Un puñado de almendras y 1 fruta fresca (mandarina, pera o kiwi).", "hora": "19:00"}
     },
     "jueves": {
-        "desayuno": {"plato": "Yogur natural con avena, semillas de lino molidas y frutillas.", "hora": "08:00"},
-        "almuerzo": {"plato": "Guiso ligero de garbanzos con espinaca, tomate triturado, calabaza y pollo desmenuzado.", "hora": "10:30"},
+        "desayuno": {"plato": "Yogur natural con avena, semillas de lino molidas y frutillas.", "hora": "07:30"},
+        "almuerzo": {"plato": "Guiso ligero de garbanzos con espinaca, tomate triturado, calabaza y pollo desmenuzado.", "hora": "10:00"},
         "merienda": {"plato": "Hummus de garbanzos con bastones de zanahoria y apio + té de tilo.", "hora": "16:00"},
-        "cena": {"plato": "Filet de pescado blanco al limón con puré mixto de papa y coliflor.", "hora": "20:00"}
+        "cena": {"plato": "Filet de pescado blanco al limón con puré mixto de papa y coliflor.", "hora": "19:00"}
     },
     "viernes": {
-        "desayuno": {"plato": "Tostadas integrales con ricotta o queso fresco, tomate y orégano.", "hora": "08:00"},
-        "almuerzo": {"plato": "Bifecito de lomo o cuadril magro con ensalada de remolacha, hojas verdes y choclo.", "hora": "10:30"},
+        "desayuno": {"plato": "Tostadas integrales con ricotta o queso fresco, tomate y orégano.", "hora": "07:30"},
+        "almuerzo": {"plato": "Bifecito de lomo o cuadril magro con ensalada de remolacha, hojas verdes y choclo.", "hora": "10:00"},
         "merienda": {"plato": "1 banana con 1 o 2 cuadritos de chocolate amargo (+70% cacao).", "hora": "16:00"},
-        "cena": {"plato": "Tortilla de papas y cebolla hecha al horno con ensalada verde.", "hora": "20:00"}
+        "cena": {"plato": "Tortilla de papas y cebolla hecha al horno con ensalada verde.", "hora": "19:00"}
     },
     "sabado": {
-        "desayuno": {"plato": "Panqueques de avena y banana (hechos con huevo y avena) + infusión.", "hora": "08:00"},
-        "almuerzo": {"plato": "Caballa o sardinas con ensalada de porotos blancos, cebolla morada, perejil y limón.", "hora": "10:30"},
+        "desayuno": {"plato": "Panqueques de avena y banana (hechos con huevo y avena) + infusión.", "hora": "07:30"},
+        "almuerzo": {"plato": "Caballa o sardinas con ensalada de porotos blancos, cebolla morada, perejil y limón.", "hora": "10:00"},
         "merienda": {"plato": "Licuado de frutas con agua o leche y 1 cucharada de semillas de chía.", "hora": "16:00"},
-        "cena": {"plato": "Pechuga de pollo al horno con berenjenas, morrones y cebollas asadas.", "hora": "20:00"}
+        "cena": {"plato": "Pechuga de pollo al horno con berenjenas, morrones y cebollas asadas.", "hora": "19:00"}
     },
     "domingo": {
-        "desayuno": {"plato": "Huevos revueltos con tomate y tostadas de pan de masa madre o integral.", "hora": "08:00"},
-        "almuerzo": {"plato": "Fideos integrales con salsa de tomate casera, albóndigas de carne magra y albahaca.", "hora": "10:30"},
+        "desayuno": {"plato": "Huevos revueltos con tomate y tostadas de pan de masa madre o integral.", "hora": "07:30"},
+        "almuerzo": {"plato": "Fideos integrales con salsa de tomate casera, albóndigas de carne magra y albahaca.", "hora": "10:00"},
         "merienda": {"plato": "Yogur natural con frutas picadas y semillas de girasol.", "hora": "16:00"},
-        "cena": {"plato": "Sopa crema de calabaza y zanahoria con semillas de zapallo y una porción de queso magro.", "hora": "20:00"}
+        "cena": {"plato": "Sopa crema de calabaza y zanahoria con semillas de zapallo y una porción de queso magro.", "hora": "19:00"}
     }
 }
 
